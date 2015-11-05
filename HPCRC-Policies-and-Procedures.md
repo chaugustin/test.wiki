@@ -65,7 +65,7 @@ The OIT Data Center Facilities group has three full-time staff members
 * Tom Kaiser, Senior Data Center Technician
 * Todd Starliper, Data Center Specialist
 
- Their offices are in the front corridor on the second floor of the building.
+Their offices are in the front corridor on the second floor of the building.
 
 # Contact
 
