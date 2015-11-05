@@ -69,4 +69,4 @@ Their offices are in the front corridor on the second floor of the building.
 
 # Contact
 
-The on-call phone for Data Center Facilities is 8-7413.  Someone will answer this phone between 8:30 and 5:00 Monday through Friday.  E-mail to dcrequest@princeton.edu will be distributed to all Data Center Facilities staff.
+The on-call phone for Data Center Facilities is 8-7413.  Someone will answer this phone between 8:30 and 5:00 Monday through Friday.  E-mail to dcrequest will be distributed to all Data Center Facilities staff.
