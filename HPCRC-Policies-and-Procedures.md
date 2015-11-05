@@ -1,11 +1,11 @@
-HPCRC Procedures and Policies
-August 6, 2013
+# HPCRC Procedures and Policies
+### August 6, 2013
 
-# Notifications
+## Notifications
 
 All departments with equipment in the HPCRC will be notified of any upcoming changes to any of the building systems that could affect operation of the building cooling or electrical systems.  Notification will be via e-mail to the hpcrc-admins list.
 
-# Access
+## Access
 
 Access to the building, the computer room (“white space”) and various other spaces within the building is controlled by enabling individuals’ campus ID cards for that access.  All internal doors also require entry of a PIN code, which is set by Matt Petty.  
 
