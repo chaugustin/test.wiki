@@ -19,7 +19,7 @@ All cabinets in the white space are locked.  Keys are kept in the Traka key cont
 
 ###Notifications
 
-All departments with equipment in the HPCRC will be notified of any upcoming changes to any of the building systems that could affect operation of the building cooling or electrical systems.  Notification will be via e-mail to the hpcrc-admins list.
+All departments with equipment in the HPCRC will be notified of any upcoming changes to any of the building systems that could affect operation of the building's cooling or electrical systems.  Notification will be via e-mail to the hpcrc-admins list.
 
 ###Delivering/Installing new equipment
 
