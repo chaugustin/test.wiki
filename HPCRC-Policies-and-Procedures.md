@@ -61,9 +61,9 @@ Parking is available by the front door and in spaces along the driveway or in fr
 
 The OIT Data Center Facilities group has three full-time staff members
 
-Matt Petty, Data Center Facilities Manager
-Tom Kaiser, Senior Data Center Technician
-Todd Starliper, Data Center Specialist
+* Matt Petty, Data Center Facilities Manager
+* Tom Kaiser, Senior Data Center Technician
+* Todd Starliper, Data Center Specialist
 
  Their offices are in the front corridor on the second floor of the building.
 
