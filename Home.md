@@ -19,9 +19,14 @@ _module load openmpi_ command can be issued setting up your environment to use t
 
 By default, the Intel compilers will be used for all Fortran and C code:
  
-
     module load openmpi
+
+To compile Fortran code:
+
     mpif90 myMPIcode.f
+
+To compile C code:
+
     mpicc myMPIcode.c
 
 ###Compiling Vectorized code on Della with Intel Compilers
