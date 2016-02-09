@@ -30,7 +30,7 @@ Due to the mixed architecture of **della**, using the Intel compiler flag, -xhos
 
 ###Compiling CUDA programs on macmillan
 
-To use the current CUDA compiler and libraries, use:
+To use the current CUDA compiler and libraries on the **macmillan** cluster, use:
 
     module load cudatoolkit
     nvcc myCUDAcode.cu
