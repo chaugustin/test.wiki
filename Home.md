@@ -59,11 +59,22 @@ To submit the job to the batch system, use:
  
     sbatch parallel.cmd
 
+### OpenMP or threaded applications
+
 While the above works fine for parallel jobs, to run an OpenMP job or threaded application one must change the srun parameters.  Since srun launches a process per core allocated, for these type of jobs you only want to launch a single process and allow the threads to use all the allocated cores.  To launch this type of job you can use:
 
     srun -n 1 --cpu-bind=none a.out
 
 or better yet, simply DON'T use srun at all for serial or multithreaded jobs.
+
+###GPU Usage
+
+GPU nodes are only available on **Tiger**.  To allocate a job using the GPUs (up to 4 per node)  you will need to add another specifier to the #SBATCH command requesting the amount of GPUs as well as sending it to the GPU partition.  Because of the way that the GPU's are laid out on a node, you must allocate both sockets if you require more than 2 GPUs.
+
+    #SBATCH -N 1
+    #SBATCH --ntasks-per-node=4
+    #SBATCH --ntasks-per-socket=2
+    #SBATCH --gres=gpu:4
 
 ## Useful commands
 
