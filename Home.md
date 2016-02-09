@@ -10,6 +10,9 @@ Programs are scheduled to run using the **sbatch** command, a component of Slurm
 ##Running Programs on Hecate
 The architecture of the **Hecate** system is very different than the other clusters.  See "[Instructions for Using Hecate](https://www.github.com/chaugustin/test/wiki/using-hecate)" for details on using **Hecate**.
 
+##Running Programs on bd (BigData)
+The bd cluster is designed for running "big data" programs using Hadoop.  For more information about this cluster see ____.
+
 ##Compiling parallel MPI programs
 
 The Gnu and Intel compilers are installed on all the clusters. The standard MPI implementation is OpenMPI, an MPICH-compatible library that supports the Infiniband infrastructure.
