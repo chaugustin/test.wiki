@@ -107,6 +107,15 @@ GPU nodes are only available on **Tiger**.  To allocate a job using the GPUs (up
 |smap/sview|A graphical display of the queues.|
 |slurmtop|A text based view of the cluster nodes|
 
+## Usage Guidelines
+
+Adroit Usage Guidelines  
+Della Usage Guidelines  
+Hecate Usage Guidelines  
+Orbital Usage Guidelines  
+Tiger Usage Guidelines  
+Micmillan Usage Guidelines  
+
 
 
 
