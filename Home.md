@@ -11,7 +11,7 @@ Programs are scheduled to run using the **sbatch** command, a component of Slurm
 The architecture of the **Hecate** system is very different than the other clusters.  See "[Instructions for Using Hecate](https://www.github.com/chaugustin/test/wiki/using-hecate)" for details on using **Hecate**.
 
 ##Running Programs on bd (BigData)
-The bd cluster is designed for running "big data" programs using Hadoop.  For more information about this cluster see ____.
+The bd cluster is designed for running "big data" programs using Hadoop.  For more information about this cluster see [Using the bd Cluster](http://www.princeton.edu/researchcomputing/computational-hardware/hadoop/)
 
 ##Compiling parallel MPI programs
 
