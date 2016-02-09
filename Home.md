@@ -4,6 +4,9 @@
 
 Logging in uses Princeton LDAP authentication. Please log in using "ssh". You may be prompted for a password. If that is the case, please enter your LDAP password.
 
+##Running Programs
+Programs are scheduled to run using the **sbatch** command, a component of Slurm.  Your job will be put into the appropriate quality of service (qos) based on time limits requested.  For further information, see the Usage Guidelines section for the system you are using and, the sbatch man page.
+
 ##Compiling parallel MPI programs
 
 By default, the Intel compilers will be used for all Fortran and C code:
