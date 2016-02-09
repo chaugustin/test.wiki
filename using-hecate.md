@@ -32,7 +32,7 @@ Once an executable is compiled, a job script needs to be created for SLURM. Here
     export OMP_NUM_THREADS=12
     srun -n1 my-openmpi-code.exec
 
-3. Hybrid job example:
+##3. Hybrid job example:
 
     #!/bin/bash
     #SBATCH --ntasks=12
@@ -53,7 +53,7 @@ Once an executable is compiled, a job script needs to be created for SLURM. Here
 To submit the job to the batch system, use:
 sbatch <slurm_script_name>
 
-4. MPI partial allocations:
+##4. MPI partial allocations:
 
     #!/bin/bash
     # parallel job using 10 processors,and runs for a max of 4 hours.
@@ -66,7 +66,7 @@ sbatch <slurm_script_name>
     srun -n 10 --cpu_bind=cores my-mpt-code.exec
  
 
-5. Interactive Job:
+##5. Interactive Job:
 
 To start an interactive job on 6 cores.
 
