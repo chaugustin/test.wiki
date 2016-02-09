@@ -1,6 +1,7 @@
 # Test SCAM Wiki
 
-[Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/test/wiki/serial-jobs)
+[Submitting jobs on Research Computing Systems](https://github.com/chaugustin/test/scam-wiki)
+[Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
 
 
 [ScientificPython as a file](https://github.com/chaugustin/test/blob/master/ScientificPython.md)  
