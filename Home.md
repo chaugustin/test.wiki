@@ -45,7 +45,7 @@ To use the current CUDA compiler and libraries on the **macmillan** cluster, use
 
 ##Submitting a Parallel Processing Job
 
-Once the parallel processing executable, a.out, is compiled, a job script to run it will need to be created for Slurm. Here is a sample command script, parallel.cmd, which uses 16 CPUs (8 CPU cores per node).  In most cases, you should specify --ntasks-per-node to be equal to the number of cores/node on the system where the job will run.  For Adroit, this is 8, for Tiger it is 16.  See the [Cluster Configuration](https://github.com/chaugustin/test/wiki/Cluster-configuration) table for details for each cluster.
+Once the parallel processing executable, a.out, is compiled, a job script to run it will need to be created for Slurm. Here is a sample command script, parallel.cmd, which uses 16 CPUs (8 CPU cores per node).  In most cases, you should specify --ntasks-per-node to be equal to the number of cores/node on the system where the job will run.  For Adroit, this is 8, for Tiger it is 16.  See the [Cluster Configuration](https://github.com/chaugustin/test/wiki/Cluster-configuration) table for details for each cluster.  If you need help with job submission parameters, send e-mail to cses@Princeton.edu or come to one of the weekly Help Sessions.
  
 MPI job:
  
