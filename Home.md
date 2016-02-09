@@ -48,7 +48,10 @@ MPI job:
     # Load openmpi environment
     module load openmpi
  
-     srun  ./a.out
+    srun  ./a.out
+    -or (from Tiger tutorial) -  
+    cd /home/yourNetID/mpi-directory
+    mpiexec ./a.out 
  
 _(NOTE: Change "yourNetID" to your own NetID in the above script.)_
 
