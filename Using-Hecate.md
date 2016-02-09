@@ -8,7 +8,7 @@
 
 ##Submitting an MPT Job
 
-Once an executable is compiled, a job script needs to be created for SLURM. Here are three sample command scripts. Note that though Hecate is a shared memory system, the processors are organized into cpu sets, where each virtual node has 6 processors. The --ntasks-per-socket keyword must always be set to 6, so as to allocate an entire CPU socket.
+Once an executable is compiled, a job script needs to be created for SLURM. Here are three sample command scripts. Note that though **Hecate** is a shared memory system, the processors are organized into cpu sets, where each virtual node has 6 processors. The --ntasks-per-socket keyword must always be set to 6, so as to allocate an entire CPU socket.
 
 ##1. Pure MPI job example:
 
