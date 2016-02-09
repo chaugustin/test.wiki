@@ -25,6 +25,13 @@ By default, the Intel compilers will be used for all Fortran and C code:
 
 Due to the mixed architecture of **della**, using the Intel compiler flag, -xhost, can result in poor performance or error messages.  Compiling with -xhost on the head node (an ivybridge) will produce code optimized for the ivybridge processors. As a result, when run on the older westmere nodes, the executable will fail with an error message similar to: "Please verify that both the operating system and the processor support Intel(R) F16C and AVX1 instructions."  When running on the newer haswell nodes, the code will run run below optimal performance.  The recommended solution is to use the -ax flag to tell the compiler to build a binary with instruction sets for each architecture, and choose the best one at runtime.  For example, instead of -xAVX or -xhost, use: -axCORE-AVX2,AVX,SSE4.2.
 
+###Compiling CUDA programs on macmillan
+
+To use the current CUDA compiler and libraries, use:
+
+    module load cudatoolkit
+    nvcc myCUDAcode.cu
+
 ##Submitting a Parallel Processing Job
 
 Once the parallel processing executable, a.out, is compiled, a job script will need to be created for Slurm. Here is a sample command script, parallel.cmd, which uses 16 CPUs (8 CPU cores per node).
