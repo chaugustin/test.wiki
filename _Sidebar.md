@@ -11,6 +11,8 @@
 
 [Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/Running-serial-jobs)
 
+[Useful commands](https://github.com/chaugustin/test/wiki/home#useful-commands)  
+
 
 
 
