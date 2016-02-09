@@ -45,16 +45,13 @@ To submit the job to the batch system, use:
 
 ## Useful commands
 
-Command 	Synopsis
-sinfo 	Shows how  nodes are being used.
-
-sshare/sprio 	Shows the priority assigned to queued jobs.
-
-squeue or qstat 	Shows jobs in the queues.
-
-smap/sview 	A graphical display of the queues.
-
-slurmtop 	A text based view of the cluster nodes
+|Command|Synopsis
+|-------|--------|
+|sinfo|Shows how  nodes are being used.|
+|sshare/sprio|Shows the priority assigned to queued jobs.|
+|squeue or qstat|Shows jobs in the queues.|
+|smap/sview|A graphical display of the queues.|
+|slurmtop|A text based view of the cluster nodes|
 
 
 
