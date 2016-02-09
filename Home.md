@@ -15,7 +15,7 @@ The bd cluster is designed for running "big data" programs using Hadoop.  For mo
 
 ##Compiling parallel MPI programs
 
-The Gnu and Intel compilers are installed on all the clusters. The standard MPI implementation is OpenMPI, an MPICH-compatible library that supports the Infiniband infrastructure.
+The Gnu and Intel compilers are installed on all the clusters. The standard MPI implementation is OpenMPI, which supports the Infiniband infrastructure.  Intel MPI is also available. 
 
 To set up your environment correctly, it is highly recommended to use the module command. This is a utility to correctly set your environment without having to know all the paths to the executables. Different environments can be set quickly allowing useful comparisons of code compiled with different executables. In most cases a simple
 _module load openmpi_ command can be issued setting up your environment to use the latest openmpi as well as the Intel compilers.
@@ -68,11 +68,7 @@ MPI job:
  
     srun  ./a.out
 
-or (version from **Tiger** tutorial)
 
-    cd /home/yourNetID/mpi-directory
-    mpiexec ./a.out 
- 
 _(NOTE: Change "yourNetID" to your own NetID in the above script.)_
 
 To submit the job to the batch system, use:
@@ -83,6 +79,11 @@ To submit the job to the batch system, use:
 
 While the above works fine for parallel jobs, to run an OpenMP job or threaded application one must change the srun parameters.  Since srun launches a process per core allocated, for these type of jobs you only want to launch a single process and allow the threads to use all the allocated cores.  To launch this type of job you can use:
 
+    #!/bin/bash
+    # parallel job using 16 processors. and runs for 4 hours (max)
+    #SBATCH -N 1   # node count -- For OpenMP this must be 1
+    #SBATCH --ntasks-per-node=12  #number of threads desired
+    #SBATCH -t 4:00:00
     srun -n 1 --cpu-bind=none a.out
 
 or better yet, simply DON'T use srun at all for serial or multithreaded jobs.
