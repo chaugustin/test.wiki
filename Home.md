@@ -5,7 +5,7 @@
 Use your Princeton (LDAP) netid and password to login to the Research Computing systems. Please log in using "ssh". You may be prompted for a password. If that is the case, please enter your LDAP password.
 
 ##Running Programs
-Programs are scheduled to run using the **sbatch** command, a component of Slurm.  Your job will be put into the appropriate quality of service (qos) based on the time limits requested.  For further information, see the Usage Guidelines section for the system you are using and, the **sbatch** man page.
+Programs are scheduled to run using the **sbatch** command, a component of Slurm.  Your job will be put into the appropriate quality of service (qos) based on the time limits requested.  For further information, see the [Usage Guidelines](#usage-guidelines) section for the system you are using and, the **sbatch** man page.
 
 ##Running Programs on Hecate
 The architecture of the **Hecate** system is very different than the other clusters.  See "[Instructions for Using Hecate](https://www.github.com/chaugustin/test/wiki/using-hecate)" for details on using **Hecate**.
