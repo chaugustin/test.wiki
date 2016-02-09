@@ -52,6 +52,12 @@ To submit the job to the batch system, use:
  
     sbatch parallel.cmd
 
+While the above works fine for parallel jobs, to run an OpenMP job or threaded application one must change the srun parameters.  Since srun launches a process per core allocated, for these type of jobs you only want to launch a single process and allow the threads to use all the allocated cores.  To launch this type of job you can use:
+
+    srun -n 1 --cpu-bind=none a.out
+
+or better yet, simply DON'T use srun at all for serial or multithreaded jobs.
+
 ## Useful commands
 
 |Command|Synopsis
