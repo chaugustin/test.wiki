@@ -7,8 +7,8 @@
 |Hecate| | | |
 |Mcmillan|6 | | |
 |Nobel|2 |12 |8.0 GB |
-|Orbital|308 |12 |48 GB|
-|Tiger|644 |16 |4 GB |
+|Orbital|308 |12 |48.0 GB|
+|Tiger|644 |16 |4.0 GB |
 
 
 
