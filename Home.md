@@ -80,7 +80,7 @@ To submit the job to the batch system, use:
 While the above works fine for parallel jobs, to run an OpenMP job or threaded application one must change the srun parameters.  Since srun launches a process per core allocated, for these type of jobs you only want to launch a single process and allow the threads to use all the allocated cores.  To launch this type of job you can use:
 
     #!/bin/bash
-    # parallel job using 16 processors. and runs for 4 hours (max)
+    # OpenMP/Multithreaded job using 12 cores and runs for 4 hours (max)
     #SBATCH -N 1   # node count -- For OpenMP this must be 1
     #SBATCH --ntasks-per-node=12  #number of threads desired
     #SBATCH -t 4:00:00
