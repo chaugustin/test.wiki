@@ -64,7 +64,9 @@ MPI job:
     module load openmpi
  
     srun  ./a.out
-    -or (from Tiger tutorial) -  
+
+    -or (version from **Tiger** tutorial) -  
+
     cd /home/yourNetID/mpi-directory
     mpiexec ./a.out 
  
