@@ -79,7 +79,7 @@ or better yet, simply DON'T use srun at all for serial or multithreaded jobs.
 
     ./a.out
 
-For more details on submitting serial jobs, see [Running Serial Jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
+For more details on submitting serial jobs, see [Running Serial Jobs](https://github.com/chaugustin/test/wiki/Running-serial-jobs)
 
 ###GPU Usage (on Tiger)
 
