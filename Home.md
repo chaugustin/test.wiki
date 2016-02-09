@@ -114,7 +114,7 @@ GPU nodes are only available on **Tiger**.  To allocate a job using the GPUs (up
 [Hecate Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-3/user-guidelines/)  
 [Orbital Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-5/user-guidelines/)  
 [Tiger Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/tiger/user-guidelines/)  
-Micmillan Usage Guidelines  
+[Mcmillan Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/experimental-systems/mcmillan/)  
 
 
 
