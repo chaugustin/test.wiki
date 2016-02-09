@@ -5,6 +5,7 @@
 [Adroit Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/adroit/user-guidelines)  
 [Della Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-2/user-guidelines/)  
 [Orbital Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-5/user-guidelines/)  
+[Tiger Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/tiger/tutorials/)  
 
 [Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
 
