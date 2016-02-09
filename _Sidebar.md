@@ -9,7 +9,7 @@
 [Tiger Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/tiger/tutorials/)  
 [Micmillan Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/experimental-systems/mcmillan/usage-guidelines/)  
 
-[Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
+[Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/Running-serial-jobs)
 
 
 
