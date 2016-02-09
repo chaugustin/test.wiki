@@ -42,7 +42,7 @@ To use the current CUDA compiler and libraries on the **macmillan** cluster, use
 
 ##Submitting a Parallel Processing Job
 
-Once the parallel processing executable, a.out, is compiled, a job script will need to be created for Slurm. Here is a sample command script, parallel.cmd, which uses 16 CPUs (8 CPU cores per node).
+Once the parallel processing executable, a.out, is compiled, a job script to run it will need to be created for Slurm. Here is a sample command script, parallel.cmd, which uses 16 CPUs (8 CPU cores per node).
  
 MPI job:
  
