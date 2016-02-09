@@ -3,6 +3,7 @@
 [Using Research Computing Systems](https://github.com/chaugustin/test/wiki)
 
 [Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
+[Adroit Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/adroit/user-guidelines/)
 [Della Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-2/user-guidelines/)
 
 [ScientificPython as a file](https://github.com/chaugustin/test/blob/master/ScientificPython.md)  
