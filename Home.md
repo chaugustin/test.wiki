@@ -105,11 +105,11 @@ GPU nodes are only available on **Tiger**.  To allocate a job using the GPUs (up
 
 |Command|Synopsis
 |-------|--------|
-|sinfo|Shows how  nodes are being used.|
-|sshare/sprio|Shows the priority assigned to queued jobs.|
-|squeue or qstat|Shows jobs in the queues.|
-|smap/sview|A graphical display of the queues.|
-|slurmtop|A text based view of the cluster nodes|
+|**sinfo**|Shows how  nodes are being used.|
+|**sshare/sprio**|Shows the priority assigned to queued jobs.|
+|**squeue** or **qstat**|Shows jobs in the queues.|
+|**smap/sview**|A graphical display of the queues.|
+|**slurmtop**|A text based view of the cluster nodes|
 
 ## Usage Guidelines
 
