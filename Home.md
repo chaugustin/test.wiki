@@ -65,7 +65,7 @@ MPI job:
  
     srun  ./a.out
 
-    -or (version from **Tiger** tutorial) -  
+or (version from **Tiger** tutorial)
 
     cd /home/yourNetID/mpi-directory
     mpiexec ./a.out 
