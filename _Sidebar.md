@@ -9,6 +9,5 @@
 [Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
 
 
-[HPCRC Procedures as a wiki page](https://github.com/chaugustin/test/wiki/HPCRC-Policies-and-Procedures)  
 
 
