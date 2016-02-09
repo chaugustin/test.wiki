@@ -2,8 +2,8 @@
 
 [Using Research Computing Systems](https://github.com/chaugustin/test/wiki)
 
-[Adroit Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/adroit/user-guidelines/)
-[Della Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-2/user-guidelines/)
+[Adroit Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/adroit/user-guidelines)
+[Della Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-2/user-guidelines/
 
 [Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
 
