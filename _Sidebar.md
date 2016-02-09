@@ -1,6 +1,6 @@
 # Test SCAM Wiki
 
-[Submitting jobs on Research Computing Systems](https://github.com/chaugustin/test/scam-wiki)
+[Submitting jobs on Research Computing Systems](https://github.com/chaugustin/test/wiki)
 [Submitting serial (non-parallel) jobs](https://github.com/chaugustin/test/wiki/serial-jobs)
 
 
