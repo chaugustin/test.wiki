@@ -14,7 +14,7 @@ The architecture of the **Hecate** system is very different than the other clust
 
 The Gnu and Intel compilers are installed on all the clusters. The standard MPI implementation is OpenMPI, an MPICH-compatible library that supports the Infiniband infrastructure.
 
-To set up your environment correctly, it is highly recommended to use the module command. This is a utility to correctly set your environment without having to know all the paths to the executables. Different environments can be set quickly allowing useful comparisons of code compiled with different executables. In most cases a simple `
+To set up your environment correctly, it is highly recommended to use the module command. This is a utility to correctly set your environment without having to know all the paths to the executables. Different environments can be set quickly allowing useful comparisons of code compiled with different executables. In most cases a simple
 _module load openmpi_ command can be issued setting up your environment to use the latest openmpi as well as the Intel compilers.
 
 By default, the Intel compilers will be used for all Fortran and C code:
