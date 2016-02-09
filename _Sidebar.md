@@ -10,5 +10,5 @@
 
 
 [HPCRC Procedures as a wiki page](https://github.com/chaugustin/test/wiki/HPCRC-Policies-and-Procedures)  
-[ScientificPython wiki page](https://github.com/chaugustin/test/wiki/ScientificPython)  
+
 
