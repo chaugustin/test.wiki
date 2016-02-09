@@ -74,9 +74,9 @@ To start an interactive job on 6 cores.
 
 Once you have the allocation, it now depends on the job type:
 
-Serial:  srun -n 1 myprogram
-Shell:  srun -n 1 bash -i
-MPI: srun myprogram
-Compiling and Submitting OpenMPI Jobs (not recommended)
+    Serial:  srun -n 1 myprogram
+    Shell:  srun -n 1 bash -i
+    MPI: srun myprogram
+    Compiling and Submitting OpenMPI Jobs (not recommended)
 
 While it is possible to build and run jobs using OpenMPI instead of MPT, this is not recommended on Hecate. Performance using OpenMPI is significantly worse than with MPT.
