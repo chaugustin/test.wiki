@@ -109,7 +109,7 @@ GPU nodes are only available on **Tiger**.  To allocate a job using the GPUs (up
 
 ## Usage Guidelines
 
-Adroit Usage Guidelines  
+[Adroit Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/adroit/user-guidelines/)  
 Della Usage Guidelines  
 [Hecate Usage Guidelines](http://www.princeton.edu/researchcomputing/computational-hardware/machine-3/user-guidelines/)  
 Orbital Usage Guidelines  
