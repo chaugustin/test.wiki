@@ -67,7 +67,7 @@ While the above works fine for parallel jobs, to run an OpenMP job or threaded a
 
 or better yet, simply DON'T use srun at all for serial or multithreaded jobs.
 
-###GPU Usage
+###GPU Usage (on Tiger)
 
 GPU nodes are only available on **Tiger**.  To allocate a job using the GPUs (up to 4 per node)  you will need to add another specifier to the #SBATCH command requesting the amount of GPUs as well as sending it to the GPU partition.  Because of the way that the GPU's are laid out on a node, you must allocate both sockets if you require more than 2 GPUs.
 
