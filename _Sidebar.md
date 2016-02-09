@@ -1,4 +1,4 @@
-# Test SCAM Wiki
+# Using RC Systems
 
 [Using Research Computing Systems](https://github.com/chaugustin/test/wiki)
 
