@@ -20,7 +20,6 @@ By default, the Intel compilers will be used for all Fortran and C code:
  
 
     module load openmpi
-    _mpif77 myMPIcode.f_
     mpif90 myMPIcode.f
     mpicc myMPIcode.c
 
