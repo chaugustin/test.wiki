@@ -25,7 +25,7 @@ To submit the job to the batch system, use:
  
     sbatch serial.cmd
  
-##Submitting Multiple Serial Tasks with a Single Job
+## Submitting Multiple Serial Tasks with a Single Job
 _NOTE: Do not use this method if the multiple serial tasks running as part of a single job are expected to have significantly different execution times. This will result in tying up idle processors_.
  
 Once the serial executable, a.out, is compiled, a job script will need to be created for Slurm. Here is a sample command script, mixed.cmd, which schedules multiple instances of a serial task.
